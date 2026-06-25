@@ -14,6 +14,8 @@ def get_info(name):
 
 get_info("charmander")
 import random
+import utils.transport
+import utils.session
 # Generate a larger dataset with 100 random integers between 1 and 999
 large_dataset = [random.randint(1, 999) for _ in range(100)]
 
